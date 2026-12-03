@@ -1,7 +1,7 @@
 # Pump Data Preprocessing 
 
 ## About the Project
-This project is part of my **Internship Training**. It focuses on preparing and preprocessing industrial pump log data using Python and Machine Learning preprocessing techniques.
+This project is part of my **Internship **. It focuses on preparing and preprocessing industrial pump log data using Python and Machine Learning preprocessing techniques.
 
 The project aims to improve data quality and prepare the dataset for further Machine Learning tasks.
 
@@ -30,8 +30,6 @@ The project aims to improve data quality and prepare the dataset for further Mac
 - Feature Scaling and Standardization.
 - Avoiding Data Leakage.
 
-## Internship Experience
-This project was completed as part of my Internship Training, where I practiced data preprocessing techniques and developed my practical skills in preparing real-world datasets.
 
 ## Project Status
 Completed as part of my Internship Training.
